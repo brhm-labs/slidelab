@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Environment & logs
+.env
+*.log
+
+# Exported images (keep folder placeholders)
+exports/*
+!exports/.gitkeep
+**/exports/*
+!**/exports/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db

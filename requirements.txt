@@ -1,0 +1,6 @@
+# SlideLab uses Python 3.10+ standard library only.
+# No third-party Python packages are required to run the editor or export PNGs.
+#
+# System requirement for PNG export:
+#   Google Chrome, Chromium, or Microsoft Edge installed locally
+#   (or set CHROME_PATH=/path/to/browser).

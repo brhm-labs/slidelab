@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&family=Space+Grotesk:wght@600;700&display=swap');
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    width: 1080px;
+    height: 1350px;
+    overflow: hidden;
+    background: #111827;
+    color: #F9FAFB;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .slide {
+    position: relative;
+    width: 1080px;
+    height: 1350px;
+    overflow: hidden;
+    background: linear-gradient(155deg, #111827 0%, #1E1B4B 100%);
+  }
+
+  .orb {
+    position: absolute;
+    width: 560px;
+    height: 560px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(124, 92, 255, 0.35) 0%, transparent 70%);
+    top: -120px;
+    right: -120px;
+  }
+
+  .topbar {
+    position: absolute;
+    top: 52px;
+    left: 64px;
+    right: 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .badge-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+  }
+  .badge-row img {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+  }
+  .counter {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    padding: 10px 22px;
+    border-radius: 999px;
+    border: 1.5px solid rgba(255,255,255,0.25);
+  }
+
+  .center {
+    position: absolute;
+    top: 230px;
+    left: 64px;
+    right: 64px;
+    display: flex;
+    flex-direction: column;
+    gap: 38px;
+  }
+
+  .headline {
+    font-size: 82px;
+    font-weight: 900;
+    line-height: 1.06;
+    letter-spacing: -0.025em;
+  }
+
+  .checklist {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .check-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 24px 28px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1.5px solid rgba(255, 255, 255, 0.14);
+    font-size: 30px;
+    font-weight: 700;
+  }
+  .check-dot {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: #22C55E;
+    color: #052E16;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    flex-shrink: 0;
+  }
+
+  .cta {
+    align-self: flex-start;
+    padding: 22px 38px;
+    border-radius: 16px;
+    background: #7C5CFF;
+    color: #FFFFFF;
+    font-size: 30px;
+    font-weight: 800;
+  }
+
+  .footer {
+    position: absolute;
+    bottom: 52px;
+    left: 64px;
+    right: 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 22px;
+    border-top: 1.5px solid rgba(255, 255, 255, 0.15);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 20px;
+    color: #94A3B8;
+  }
+</style>
+</head>
+<body>
+  <div class="slide">
+    <div class="orb"></div>
+    <div class="topbar">
+      <div class="badge-row">
+        <img src="../assets/studio-badge.svg" alt="Demo Badge" />
+        <span>@yourhandle</span>
+      </div>
+      <div class="counter">03 / 03</div>
+    </div>
+
+    <div class="center">
+      <div class="headline">Ready to build your own deck?</div>
+
+      <div class="checklist">
+        <div class="check-item"><span class="check-dot">✓</span> Drag, resize, and tweak any element visually</div>
+        <div class="check-item"><span class="check-dot">✓</span> Toggle RTL / LTR for Arabic, Hebrew, or English</div>
+        <div class="check-item"><span class="check-dot">✓</span> Save clean HTML and export crisp PNG slides</div>
+      </div>
+
+      <div class="cta">Save this post for your next carousel</div>
+    </div>
+
+    <div class="footer">
+      <span>SLIDELAB DEMO</span>
+      <span>@yourhandle</span>
+    </div>
+  </div>
+</body>
+</html>

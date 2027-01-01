@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&family=Space+Grotesk:wght@600;700&display=swap');
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    width: 1080px;
+    height: 1350px;
+    overflow: hidden;
+    background: #F8FAFC;
+    color: #0F172A;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .slide {
+    position: relative;
+    width: 1080px;
+    height: 1350px;
+    overflow: hidden;
+    background-color: #F8FAFC;
+    background-image:
+      linear-gradient(rgba(15,23,42,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(15,23,42,0.05) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  .topbar {
+    position: absolute;
+    top: 52px;
+    left: 64px;
+    right: 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .pill {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    padding: 10px 22px;
+    border-radius: 999px;
+    background: #0F172A;
+    color: #FFFFFF;
+  }
+  .counter {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    padding: 10px 22px;
+    border-radius: 999px;
+    background: #FFFFFF;
+    border: 2.5px solid #0F172A;
+  }
+
+  .content {
+    position: absolute;
+    top: 200px;
+    left: 64px;
+    right: 64px;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+  }
+
+  .step-num {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 112px;
+    font-weight: 700;
+    line-height: 0.9;
+    color: #6D28D9;
+  }
+
+  .title {
+    font-size: 74px;
+    font-weight: 900;
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+  }
+
+  .bars {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+    margin-top: 12px;
+  }
+  .bar-row {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .bar-head {
+    display: flex;
+    justify-content: space-between;
+    font-size: 28px;
+    font-weight: 800;
+  }
+  .track {
+    height: 54px;
+    border-radius: 14px;
+    background: #E2E8F0;
+    border: 3px solid #0F172A;
+    padding: 5px;
+  }
+  .fill-bad {
+    height: 100%;
+    width: 28%;
+    border-radius: 8px;
+    background: #EF4444;
+  }
+  .fill-good {
+    height: 100%;
+    width: 92%;
+    border-radius: 8px;
+    background: #16A34A;
+  }
+
+  .callout {
+    padding: 30px 34px;
+    border-radius: 20px;
+    background: #FFFFFF;
+    border: 3px solid #0F172A;
+    box-shadow: 8px 8px 0 #6D28D9;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.45;
+  }
+
+  .footer {
+    position: absolute;
+    bottom: 52px;
+    left: 64px;
+    right: 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 22px;
+    border-top: 2px solid rgba(15, 23, 42, 0.14);
+  }
+  .foot-note {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: #64748B;
+  }
+</style>
+</head>
+<body>
+  <div class="slide">
+    <div class="topbar">
+      <div class="pill">RULE #1</div>
+      <div class="counter">02 / 03</div>
+    </div>
+
+    <div class="content">
+      <div class="step-num">01</div>
+      <div class="title">One clear idea per slide beats walls of text.</div>
+
+      <div class="bars">
+        <div class="bar-row">
+          <div class="bar-head"><span>Crowded Slide</span><span style="color:#EF4444;">28% Read</span></div>
+          <div class="track"><div class="fill-bad"></div></div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-head"><span>Focused Visual Hierarchy</span><span style="color:#16A34A;">92% Read</span></div>
+          <div class="track"><div class="fill-good"></div></div>
+        </div>
+      </div>
+
+      <div class="callout">Give every headline breathing room. Use contrast and alignment so readers grasp the point in under 2 seconds.</div>
+    </div>
+
+    <div class="footer">
+      <div class="foot-note">DEMO CAROUSEL • RULE 01</div>
+      <div class="pill">Next →</div>
+    </div>
+  </div>
+</body>
+</html>
