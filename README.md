@@ -3,6 +3,8 @@
 **A local, Canva-style visual editor for AI-generated HTML/CSS carousels.**  
 Drag, resize, reorder layers, edit text inline, save clean HTML back to disk, and export pixel-perfect PNG slides—with zero `npm` or `pip` dependencies.
 
+> Want an AI workflow to generate on-brand slides for SlideLab? Pair it with the **[SlideLab Carousel Skill](https://github.com/brhm-labs/slidelab-carousel-skill)**.
+
 ---
 
 ## Setup with Your AI Agent
